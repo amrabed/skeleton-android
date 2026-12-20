@@ -9,3 +9,7 @@ updates:
       dependencies:
         patterns:
           - "*"
+    # 10.x is a Jetpack Compose rewrite incompatible with the View-based UI
+    ignore:
+      - dependency-name: "com.firebaseui:firebase-ui-auth"
+        versions: [">=10.0.0"]
